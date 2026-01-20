@@ -1,0 +1,28 @@
+.app{
+    height: 100%;
+}
+.app .header{
+    height: 50px;
+    background: dodgerblue;
+    color: white;
+    font-size: 14pt;
+    font-weight: bold;
+    line-height: 50px;
+    text-align: center;
+}
+.app .footer{
+    height: 30px;
+    background: dodgerblue;
+    color: white;
+    font-size: 8pt;
+    line-height: 30px;
+    text-align: center;
+}
+.app .section{
+    height: calc(100% - 120px);
+    overflow: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    padding: 20px;
+}
